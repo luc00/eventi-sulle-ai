@@ -1,0 +1,6 @@
+{
+  "name": "AI Pulse Radar",
+  "description": "Radar editoriale e scoperta in tempo reale di eventi AI globali, conferenze, summit e hackathon direttamente nel browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
